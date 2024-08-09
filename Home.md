@@ -1,18 +1,18 @@
-Overview
+## Overview
 * Directory of left wing organizations, categorized and tagged for easy searchability
 
-Code
+## Code
 * Vanilla HTML/JS/CSS site
 * Data source: static JSON file that's built from a query from a postgres database. No job to update it manually exporting, saving locally, pushing to GutHub repo.
 
-Postgres - Database
+## Postgres - Database
 * hosted on heroku
 
-Directus - Content Management
+## Directus - Content Management
 * directus
    * instance hosted on ???
    * images hosted on supabase
    * emails sent out via SendGrid
 
-Deployed 
+## Deployed 
 * via GitHub Pages
