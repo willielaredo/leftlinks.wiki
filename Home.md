@@ -10,7 +10,7 @@
 
 ## Directus - Content Management
 * directus
-   * instance hosted on ???
+   * instance hosted on render
    * images hosted on supabase
    * emails sent out via SendGrid
 
